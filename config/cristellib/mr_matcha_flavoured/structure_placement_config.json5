@@ -1,0 +1,12 @@
+{
+	"abbey": {
+		"salt": 10187261,
+		"separation": 40,
+		"spacing": 60
+	},
+	"villages": {
+		"salt": 10387312,
+		"separation": 50,
+		"spacing": 80
+	}
+}

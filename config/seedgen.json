@@ -1,0 +1,9 @@
+{
+  "enable": true,
+  "showProgress": false,
+  "generateForFreecam": false,
+  "generateForWorldMapCenter": false,
+  "radius": 64,
+  "threads": 32,
+  "seeds": {}
+}

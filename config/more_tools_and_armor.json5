@@ -1,0 +1,13 @@
+{
+	"showTooltip": true,
+	"endermanSave": true,
+	"powderSnowWalk": true,
+	"ironGolemPassive": true,
+	"endermanPassive": true,
+	"phantomPassive": true,
+	// Instand Damage always gets applied
+	"statusEffectImmune": true,
+	"bedrockMining": true,
+	"randomOre": true,
+	"moreXP": true
+}

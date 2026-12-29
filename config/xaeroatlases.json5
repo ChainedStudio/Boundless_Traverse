@@ -1,0 +1,10 @@
+{
+  // allows to showing coordinates in action bar when player have compass in hand.
+  enable_coords_with_compass: true,
+  // sets value of gamerule 'reduced_debug_info'.
+  reduced_debug_info: true,
+  // sets formatting in action bar, when showing coords of DEFAULT text
+  formatting_default_text: '&3',
+  // sets formatting in action bar, when showing coords of VALUE text
+  formatting_value_text: '&b&l'
+}

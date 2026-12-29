@@ -1,0 +1,9 @@
+{
+  "enabledPacks": [
+    "minecraft.yaml",
+    "text_art_faces.yaml",
+    "letters.yaml",
+    "arrows.yaml"
+  ],
+  "version": 1
+}

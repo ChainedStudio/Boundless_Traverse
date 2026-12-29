@@ -1,0 +1,22 @@
+{
+	"giant_pyramids_large": {
+		"salt": 1923847561,
+		"separation": 36,
+		"spacing": 360
+	},
+	"giant_pyramids_medium": {
+		"salt": 1923847561,
+		"separation": 36,
+		"spacing": 360
+	},
+	"giant_pyramids_small": {
+		"salt": 1923847561,
+		"separation": 36,
+		"spacing": 360
+	},
+	"heart_trees": {
+		"salt": 1749261831,
+		"separation": 8,
+		"spacing": 10
+	}
+}

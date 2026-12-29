@@ -1,0 +1,10 @@
+reliable_requiem:crystal_heart	inventory_particles:crystal_heart/glint/glint0_0	0	0	8	8
+reliable_requiem:crystal_heart	inventory_particles:crystal_heart/glint/glint0_1	8	0	8	8
+reliable_requiem:crystal_heart	inventory_particles:crystal_heart/glint/glint0_2	16	0	8	8
+reliable_requiem:crystal_heart	inventory_particles:crystal_heart/glint/glint0_3	24	0	8	8
+reliable_requiem:crystal_heart	inventory_particles:crystal_heart/glint/glint0_4	32	0	8	8
+reliable_requiem:crystal_shard	inventory_particles:crystal_shard/glint/glint0_0	40	0	8	8
+reliable_requiem:crystal_shard	inventory_particles:crystal_shard/glint/glint0_1	48	0	8	8
+reliable_requiem:crystal_shard	inventory_particles:crystal_shard/glint/glint0_2	56	0	8	8
+reliable_requiem:crystal_shard	inventory_particles:crystal_shard/glint/glint0_3	64	0	8	8
+reliable_requiem:crystal_shard	inventory_particles:crystal_shard/glint/glint0_4	72	0	8	8

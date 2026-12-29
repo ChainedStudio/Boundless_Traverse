@@ -1,0 +1,572 @@
+{
+	"agglomeration_of_eyes": {
+		"salt": 1692969302,
+		"separation": 1,
+		"spacing": 2
+	},
+	"ambrosia_stem": {
+		"salt": 13096214,
+		"separation": 35,
+		"spacing": 80
+	},
+	"ambushed_fortress": {
+		"salt": 1234478008,
+		"separation": 32,
+		"spacing": 54
+	},
+	"ancient_flesh_core": {
+		"salt": 231532013,
+		"separation": 1,
+		"spacing": 2
+	},
+	"ashen_pillar": {
+		"salt": 139962011,
+		"separation": 0,
+		"spacing": 3
+	},
+	"big_monolith": {
+		"salt": 1488133606,
+		"separation": 0,
+		"spacing": 1
+	},
+	"big_monolith_variant": {
+		"salt": 755651467,
+		"separation": 0,
+		"spacing": 1
+	},
+	"big_smoke_vent_1": {
+		"salt": 2084597860,
+		"separation": 1,
+		"spacing": 5
+	},
+	"big_smoke_vent_2": {
+		"salt": 2084405485,
+		"separation": 2,
+		"spacing": 4
+	},
+	"big_smoke_vent_3": {
+		"salt": 2083443613,
+		"separation": 3,
+		"spacing": 6
+	},
+	"blue_giant_eye": {
+		"salt": 740365445,
+		"separation": 2,
+		"spacing": 4
+	},
+	"bone_arch": {
+		"salt": 1789500346,
+		"separation": 0,
+		"spacing": 4
+	},
+	"bone_hand_1": {
+		"salt": 1235947877,
+		"separation": 1,
+		"spacing": 4
+	},
+	"bone_hand_2": {
+		"salt": 1235755503,
+		"separation": 1,
+		"spacing": 5
+	},
+	"bone_spike_1": {
+		"salt": 2057757015,
+		"separation": 1,
+		"spacing": 4
+	},
+	"bone_spike_2": {
+		"salt": 2058334138,
+		"separation": 2,
+		"spacing": 6
+	},
+	"bone_spike_3": {
+		"salt": 2058141764,
+		"separation": 1,
+		"spacing": 7
+	},
+	"broken_jaw": {
+		"salt": 1388694394,
+		"separation": 4,
+		"spacing": 6
+	},
+	"broken_portal": {
+		"salt": 1059095064,
+		"separation": 44,
+		"spacing": 62
+	},
+	"brown_giant_eye": {
+		"salt": 173135375,
+		"separation": 1,
+		"spacing": 3
+	},
+	"cemetary": {
+		"salt": 841011413,
+		"separation": 35,
+		"spacing": 55
+	},
+	"common_giant_skeleton": {
+		"salt": 138310224,
+		"separation": 5,
+		"spacing": 14
+	},
+	"connected_small_infested_pillars": {
+		"salt": 1672964097,
+		"separation": 1,
+		"spacing": 2
+	},
+	"connected_small_infested_pillars_variant": {
+		"salt": 1439841664,
+		"separation": 1,
+		"spacing": 2
+	},
+	"covered_ancient_ruins": {
+		"salt": 1822915504,
+		"separation": 2,
+		"spacing": 3
+	},
+	"cross_hanging_cages": {
+		"salt": 1147163981,
+		"separation": 1,
+		"spacing": 4
+	},
+	"cult_ruins_1": {
+		"salt": 1176514033,
+		"separation": 2,
+		"spacing": 4
+	},
+	"cult_ruins_2": {
+		"salt": 1176321658,
+		"separation": 3,
+		"spacing": 5
+	},
+	"cult_ruins_3": {
+		"salt": 1176898782,
+		"separation": 2,
+		"spacing": 6
+	},
+	"cult_ruins_4": {
+		"salt": 1176706407,
+		"separation": 1,
+		"spacing": 4
+	},
+	"cult_ruins_5": {
+		"salt": 1175744535,
+		"separation": 2,
+		"spacing": 6
+	},
+	"cult_ruins_6": {
+		"salt": 1175552161,
+		"separation": 3,
+		"spacing": 5
+	},
+	"cut_bone_pillar": {
+		"salt": 1701761104,
+		"separation": 1,
+		"spacing": 4
+	},
+	"dead_worm": {
+		"salt": 2140415955,
+		"separation": 4,
+		"spacing": 8
+	},
+	"desolate_fortification": {
+		"salt": 305025212,
+		"separation": 54,
+		"spacing": 70
+	},
+	"eroded_marrow_pillar": {
+		"salt": 1535305526,
+		"separation": 0,
+		"spacing": 2
+	},
+	"eroded_pillar_1": {
+		"salt": 2049690448,
+		"separation": 0,
+		"spacing": 1
+	},
+	"eroded_pillar_2": {
+		"salt": 2049498074,
+		"separation": 0,
+		"spacing": 1
+	},
+	"flesh_arch": {
+		"salt": 1443111363,
+		"separation": 1,
+		"spacing": 4
+	},
+	"flesh_eye_tree": {
+		"salt": 1372924039,
+		"separation": 2,
+		"spacing": 3
+	},
+	"flesh_rib_1": {
+		"salt": 1587386131,
+		"separation": 1,
+		"spacing": 2
+	},
+	"flesh_rib_2": {
+		"salt": 1587193756,
+		"separation": 1,
+		"spacing": 2
+	},
+	"flesh_ribs_1": {
+		"salt": 1375098973,
+		"separation": 1,
+		"spacing": 2
+	},
+	"flesh_ribs_eyes": {
+		"salt": 584356774,
+		"separation": 2,
+		"spacing": 3
+	},
+	"flesh_tentacles": {
+		"salt": 2099097293,
+		"separation": 3,
+		"spacing": 5
+	},
+	"fleshy_giant_skull": {
+		"salt": 1441447488,
+		"separation": 2,
+		"spacing": 4
+	},
+	"forgotten_outpost": {
+		"salt": 1935667717,
+		"separation": 48,
+		"spacing": 50
+	},
+	"fossil_1": {
+		"salt": 1240399150,
+		"separation": 5,
+		"spacing": 8
+	},
+	"fossil_1_rotten": {
+		"salt": 1957989275,
+		"separation": 5,
+		"spacing": 10
+	},
+	"fossil_2": {
+		"salt": 1240206776,
+		"separation": 5,
+		"spacing": 8
+	},
+	"fossil_2_rotten": {
+		"salt": 1505014956,
+		"separation": 5,
+		"spacing": 10
+	},
+	"fossil_3": {
+		"salt": 1282336780,
+		"separation": 5,
+		"spacing": 8
+	},
+	"fossil_3_rotten": {
+		"salt": 1406285661,
+		"separation": 5,
+		"spacing": 10
+	},
+	"fossil_4": {
+		"salt": 1282144406,
+		"separation": 5,
+		"spacing": 8
+	},
+	"fossil_4_rotten": {
+		"salt": 2118476916,
+		"separation": 5,
+		"spacing": 10
+	},
+	"fossil_5": {
+		"salt": 1282721529,
+		"separation": 5,
+		"spacing": 8
+	},
+	"fossil_5_rotten": {
+		"salt": 1056692339,
+		"separation": 5,
+		"spacing": 8
+	},
+	"gaol_settlement": {
+		"salt": 131170223,
+		"separation": 8,
+		"spacing": 12
+	},
+	"gaol_watchtower": {
+		"salt": 816616124,
+		"separation": 18,
+		"spacing": 45
+	},
+	"giant_cross_hanging_cages": {
+		"salt": 123601728,
+		"separation": 4,
+		"spacing": 8
+	},
+	"giant_flesh_rib_1": {
+		"salt": 1453080896,
+		"separation": 2,
+		"spacing": 4
+	},
+	"giant_flesh_rib_2": {
+		"salt": 1452888521,
+		"separation": 2,
+		"spacing": 4
+	},
+	"giant_pustule": {
+		"salt": 1686754575,
+		"separation": 2,
+		"spacing": 4
+	},
+	"giant_skeleton": {
+		"salt": 1278589813,
+		"separation": 15,
+		"spacing": 20
+	},
+	"giant_skull": {
+		"salt": 1417657022,
+		"separation": 6,
+		"spacing": 10
+	},
+	"giant_skull_broken": {
+		"salt": 1695576724,
+		"separation": 4,
+		"spacing": 8
+	},
+	"giant_tombstone_1": {
+		"salt": 729926192,
+		"separation": 2,
+		"spacing": 4
+	},
+	"giant_tombstone_2": {
+		"salt": 730503315,
+		"separation": 1,
+		"spacing": 5
+	},
+	"giant_tombstone_3": {
+		"salt": 730310941,
+		"separation": 3,
+		"spacing": 6
+	},
+	"giant_tombstone_4": {
+		"salt": 735505051,
+		"separation": 3,
+		"spacing": 5
+	},
+	"green_giant_eye": {
+		"salt": 1456386060,
+		"separation": 3,
+		"spacing": 5
+	},
+	"hivemind_chamber": {
+		"salt": 1856025904,
+		"separation": 10,
+		"spacing": 25
+	},
+	"huge_rib_cage": {
+		"salt": 2073440914,
+		"separation": 5,
+		"spacing": 12
+	},
+	"huge_spine": {
+		"salt": 1733655641,
+		"separation": 6,
+		"spacing": 11
+	},
+	"lighthouse": {
+		"salt": 1463095153,
+		"separation": 60,
+		"spacing": 80
+	},
+	"living_quarters": {
+		"salt": 611093970,
+		"separation": 35,
+		"spacing": 62
+	},
+	"long_skull": {
+		"salt": 1627735598,
+		"separation": 9,
+		"spacing": 14
+	},
+	"monolith_big_pillar": {
+		"salt": 332158012,
+		"separation": 0,
+		"spacing": 2
+	},
+	"old_bone_spiral": {
+		"salt": 281405014,
+		"separation": 1,
+		"spacing": 2
+	},
+	"old_watchtower": {
+		"salt": 1561201279,
+		"separation": 30,
+		"spacing": 48
+	},
+	"ossuary": {
+		"salt": 829220901,
+		"separation": 25,
+		"spacing": 50
+	},
+	"overgrown_statue": {
+		"salt": 870816508,
+		"separation": 24,
+		"spacing": 70
+	},
+	"overlooking_citadel": {
+		"salt": 2028987210,
+		"separation": 60,
+		"spacing": 80
+	},
+	"overseeing_titan": {
+		"salt": 1002400631,
+		"separation": 12,
+		"spacing": 18
+	},
+	"penitentiary": {
+		"salt": 566322456,
+		"separation": 40,
+		"spacing": 210
+	},
+	"primordial_nest": {
+		"salt": 106051647,
+		"separation": 8,
+		"spacing": 18
+	},
+	"prison_of_heretics": {
+		"salt": 374576006,
+		"separation": 20,
+		"spacing": 55
+	},
+	"rotten_flesh_rib": {
+		"salt": 1973225710,
+		"separation": 2,
+		"spacing": 3
+	},
+	"rotten_flesh_skull": {
+		"salt": 1373247765,
+		"separation": 1,
+		"spacing": 4
+	},
+	"rotten_giant_skull": {
+		"salt": 1682327407,
+		"separation": 6,
+		"spacing": 9
+	},
+	"rotten_tomb": {
+		"salt": 1121890782,
+		"separation": 25,
+		"spacing": 50
+	},
+	"rotten_wood_root": {
+		"salt": 861502835,
+		"separation": 0,
+		"spacing": 1
+	},
+	"rotting_corpse_wall": {
+		"salt": 1544429390,
+		"separation": 1,
+		"spacing": 2
+	},
+	"shipping_camp": {
+		"salt": 911494171,
+		"separation": 16,
+		"spacing": 30
+	},
+	"small_infested_pillar": {
+		"salt": 886706334,
+		"separation": 1,
+		"spacing": 2
+	},
+	"small_infested_pillar_variant": {
+		"salt": 1583451583,
+		"separation": 1,
+		"spacing": 2
+	},
+	"somber_cathedral": {
+		"salt": 195239201,
+		"separation": 100,
+		"spacing": 114
+	},
+	"spine": {
+		"salt": 2101795761,
+		"separation": 0,
+		"spacing": 6
+	},
+	"stalker_statue": {
+		"salt": 104324305,
+		"separation": 40,
+		"spacing": 55
+	},
+	"temporary_gaol": {
+		"salt": 1350739744,
+		"separation": 12,
+		"spacing": 24
+	},
+	"tiny_cross_hanging_cages": {
+		"salt": 2094183104,
+		"separation": 2,
+		"spacing": 5
+	},
+	"tiny_monolith": {
+		"salt": 1021012624,
+		"separation": 0,
+		"spacing": 1
+	},
+	"tiny_monolith_variant": {
+		"salt": 1981471578,
+		"separation": 0,
+		"spacing": 1
+	},
+	"trapped_void_chest": {
+		"salt": 769279538,
+		"separation": 42,
+		"spacing": 100
+	},
+	"viscera_blue_eye": {
+		"salt": 2133709952,
+		"separation": 1,
+		"spacing": 4
+	},
+	"viscera_green_eye": {
+		"salt": 103392483,
+		"separation": 2,
+		"spacing": 5
+	},
+	"viscera_red_eye": {
+		"salt": 2126741548,
+		"separation": 3,
+		"spacing": 6
+	},
+	"viscera_yellow_eye": {
+		"salt": 992098349,
+		"separation": 4,
+		"spacing": 7
+	},
+	"void_outpost": {
+		"salt": 309857775,
+		"separation": 45,
+		"spacing": 85
+	},
+	"void_shrine": {
+		"salt": 2077717343,
+		"separation": 44,
+		"spacing": 56
+	},
+	"vulture_nest": {
+		"salt": 1177894774,
+		"separation": 4,
+		"spacing": 10
+	},
+	"watcher_chamber": {
+		"salt": 1547614623,
+		"separation": 10,
+		"spacing": 25
+	},
+	"weaver_monument": {
+		"salt": 1396736609,
+		"separation": 24,
+		"spacing": 32
+	},
+	"workshop": {
+		"salt": 206748689,
+		"separation": 25,
+		"spacing": 75
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"giant_pyramids_large": {
+		"giant_pyramid_large": true
+	},
+	"giant_pyramids_medium": {
+		"giant_pyramid_medium": true
+	},
+	"giant_pyramids_small": {
+		"giant_pyramid_small": true
+	},
+	"heart_trees": {
+		"heart_tree": true
+	},
+	"stargates": {
+		"stargate": true,
+		"stargate_desert": true,
+		"stargate_jungle": true,
+		"stargate_mountain": true,
+		"stargate_nether": true,
+		"stargate_ocean": true,
+		"stargate_swamp": true
+	}
+}

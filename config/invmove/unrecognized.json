@@ -1,0 +1,40 @@
+{
+  "allowMovement": {
+    "net.minecraft.client.gui.screens.PauseScreen": true,
+    "punchy.client.tuning.TuningWorkbenchScreen": true,
+    "punchy.client.config.PunchyConfigScreen": true,
+    "org.polyfrost.oneconfig.internal.ui.compose.impls.OneConfigUIScreen": true,
+    "net.levelz.screen.LevelScreen": true,
+    "net.jobsaddon.screen.JobScreen": true,
+    "net.levelz.screen.SkillRestrictionScreen": true,
+    "com.evandev.fieldguide.client.gui.screens.FieldGuideJournalScreen": true,
+    "net.levelz.screen.SkillInfoScreen": true,
+    "red.jackf.chesttracker.impl.gui.screen.ChestTrackerScreen": true,
+    "net.levelz.screen.RestrictionEditorScreen": true,
+    "fi.dy.masa.minihud.gui.GuiConfigs": true,
+    "com.reggarf.mods.better_lib.popup.gui.WelcomePopupScreen": true,
+    "fi.dy.masa.malilib.MaLiLibConfigGui": true,
+    "betteradvancements.common.gui.BetterAdvancementsScreen": true,
+    "xaero.map.gui.GuiMap": true,
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "yourdailymodder.weaponmaster.gui.WeaponMasterScreen": true,
+    "io.homo.superresolution.common.gui.MaterialConfigScreen": true,
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true,
+    "org.tastytrash.spatialGUI.editor.EditorScreen": true,
+    "com.specialities.client.SkillsScreen": true,
+    "net.minecraft.client.gui.screens.ConfirmLinkScreen": true,
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true,
+    "fi.dy.masa.litematica.gui.GuiMainMenu": true
+  },
+  "hideBackground": {
+    "net.levelz.screen.LevelScreen": true,
+    "net.jobsaddon.screen.JobScreen": true,
+    "net.levelz.screen.SkillRestrictionScreen": true,
+    "net.levelz.screen.SkillInfoScreen": true,
+    "red.jackf.chesttracker.impl.gui.screen.ChestTrackerScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "io.homo.superresolution.common.gui.MaterialConfigScreen": true,
+    "org.tastytrash.spatialGUI.editor.EditorScreen": true,
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true
+  }
+}

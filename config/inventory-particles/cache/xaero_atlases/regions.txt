@@ -1,0 +1,12 @@
+xaero_atlases:atlas	inventory_particles:atlas/fallback/standard_0	0	0	8	8
+xaero_atlases:atlas	inventory_particles:atlas/fallback/standard_1	8	0	8	8
+xaero_atlases:atlas	inventory_particles:atlas/fallback/standard_2	16	0	8	8
+xaero_atlases:atlas	inventory_particles:atlas/fallback/standard_3	24	0	8	8
+xaero_atlases:atlas	inventory_particles:atlas/fallback/standard_4	32	0	8	8
+xaero_atlases:atlas	inventory_particles:atlas/fallback/standard_5	40	0	8	8
+xaero_atlases:atlas_with_compass	inventory_particles:atlas_with_compass/fallback/standard_0	48	0	8	8
+xaero_atlases:atlas_with_compass	inventory_particles:atlas_with_compass/fallback/standard_1	56	0	8	8
+xaero_atlases:atlas_with_compass	inventory_particles:atlas_with_compass/fallback/standard_2	64	0	8	8
+xaero_atlases:atlas_with_compass	inventory_particles:atlas_with_compass/fallback/standard_3	72	0	8	8
+xaero_atlases:atlas_with_compass	inventory_particles:atlas_with_compass/fallback/standard_4	80	0	8	8
+xaero_atlases:atlas_with_compass	inventory_particles:atlas_with_compass/fallback/standard_5	88	0	8	8

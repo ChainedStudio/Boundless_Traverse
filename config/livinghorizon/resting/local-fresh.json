@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "players": [
+    {
+      "name": "MarsThePlanet_",
+      "id": "6e9e52af-0ef0-4bef-b818-9d63653642de",
+      "textures": "ewogICJ0aW1lc3RhbXAiIDogMTc5Njg5NzcyMDAxOCwKICAicHJvZmlsZUlkIiA6ICJhZDA5MTE1MWM3ZWU0MmY5YmM4NTc3ODdjNGNkNzUwOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXJzVGhlUGxhbmV0XyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85MWE0NjVmOWVjMTI0ZmE1ZThhOWQ0MzQyZGU0YTQ0MmNiOGQ5ZTE4OWVmMjJjZTJjMjI3NzJlMzU4MGRjMzQ2IgogICAgfQogIH0KfQ\u003d\u003d",
+      "signature": "m6GM5ht9DO4usLLHdPhJLGDK63G977uvtW8fzMm2XUI+3QIJx/q8/A3sOJbNwKV/OKbzC6RdiBARN2VK9iXA5PA85SVGvm0UH/CduAnpMLh9Nai5gizb+jVHvNl0Ed4rSoIyLfSvCNoeZG/puzyxWIhiMvNEiDbEslb8NK+pFNRTIestI+6s9ucg+Fe3sx1XEFrD77PTH2o2Q5odU7nxzS/Mc2HSBBnq3AHT0vr/+VfuL2KsYgXREsRghxZbhyuD24u1Z4MTEdqW6vKrg4LwsdA+kVVaDRYrCb/L8xXkWR09ZiuWQD4KabGNtXzh0zjTQrdh2CUHeaCQ2zOPyG/DggCv2AnxLZV+MIfYxO4H3cVHO3CN/Pd4LBxB5d2Odez18ZCLNrmNe0UPQnbNWPiwROWNrtcjAMwR15peHGfCX87IRYOd1sOoW9QqqIgdtPxljDOqt+YGRwYpX4VHbhLepj6Egc2gX9Fn0GVZGPNwYSbPv6qMsu2Scgm4vw6gbfDY7sqYoEQGpUCUk4yhnGPCYU0f8w0p6ESgCTSpWIh3hmddh3k+TrRjqGhzXWZX14mkJ5U8bVMZsVyQr19baStFDeccWKNoefA87S2Gks3iTDxutmDs3Lw2qbC0YhLnR7sVFM2JGlR6TEOzskz7Gui3cwTLuvavTzMP7tBfl8/Qtzw\u003d",
+      "dimension": "minecraft:overworld",
+      "x": -12.5,
+      "y": 64.0,
+      "z": 836.5,
+      "yaw": 73.125,
+      "lastSeen": 1796897719184,
+      "gear": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ]
+}
